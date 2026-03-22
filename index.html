@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TourMundial 2026</title>
+
+<style>
+
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* BODY */
+body{
+    font-family:'Segoe UI', sans-serif;
+    background: linear-gradient(to right,#eef4ff,#dfe9ff);
+    color:#333;
+    text-align:center;
+}
+
+/* HEADER */
+header{
+    background:#1b3a6b;
+    color:white;
+    padding:40px 20px;
+}
+
+/* CONTENEDOR */
+.container{
+    width:85%;
+    margin:auto;
+    padding:30px;
+}
+
+/* SECCIONES */
+section{
+    margin-bottom:40px;
+}
+
+/* LISTAS */
+ul, ol{
+    text-align:left;
+    display:inline-block;
+    margin-top:10px;
+}
+
+/* TARJETAS */
+.card{
+    background:white;
+    margin:10px auto;
+    padding:15px;
+    width:60%;
+    border-radius:12px;
+    box-shadow:0 6px 15px rgba(0,0,0,0.2);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+/* BOTÓN */
+.btn{
+    display:inline-block;
+    margin:20px;
+    padding:10px 15px;
+    background:#ffcc00;
+    color:black;
+    text-decoration:none;
+    border-radius:8px;
+    font-weight:bold;
+}
+
+.btn:hover{
+    background:#e6b800;
+}
+
+/* IMÁGENES */
+img{
+    width:80%;
+    margin:15px;
+    border-radius:12px;
+}
+
+/* IFRAME */
+iframe{
+    width:90%;
+    height:500px;
+    margin-top:20px;
+    border-radius:10px;
+}
+
+/* BOTÓN TOP */
+#topBtn{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#1b3a6b;
+    color:white;
+    border:none;
+    padding:10px 15px;
+    border-radius:50%;
+    cursor:pointer;
+}
+
+/* FOOTER */
+footer{
+    background:#1b3a6b;
+    color:white;
+    padding:20px;
+    margin-top:40px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>TourMundial 2026 ⚽</h1>
+<p>Lugares para conocer en Ciudad de México y Estado de México rumbo al Mundial</p>
+</header>
+
+<div class="container">
+
+<!-- INTRO -->
+<section>
+<p>
+Conoce sitios de interés turístico y gastronómico en México y prepárate para vivir la experiencia del Mundial 2026.
+</p>
+</section>
+
+<!-- EDOMEX -->
+<section>
+<h2>📍 Estado de México</h2>
+<div class="card">Toluca </div>
+<div class="card">Restaurante Mochomos Metepec </div>
+<div class="card"> Nevado de Toluca </div>
+<div class="card">Museo del Virreinato en Tepotzotlán</div>
+
+</section>
+
+<!-- CDMX -->
+<section>
+<h2>📍 Ciudad de México</h2>
+
+<div class="card">Centro Histórico</div>
+<div class="card">Restaurante El Cardenal</div>
+<div class="card">Coyoacán</div>
+
+</section>
+
+<!-- CANCIÓN -->
+<section>
+<h2>🎵 Canción oficial Mundial 2026</h2>
+
+<a class="btn" href="https://www.youtube.com/watch?v=l-80ZC60qQw&list=RDl-80ZC60qQw&start_radio=1" target="_blank">
+▶️ Escuchar canción
+</a>
+
+<p><b>¡Vamos México!</b></p>
+
+</section>
+
+<div class="carousel">
+    <div class="carousel-track">
+        <img src="imagen1.png" alt="Imagen 1">
+        <img src="imagen3.png" alt="Imagen 2">
+    </div>
+</div>
+
+<h3>🐾 Las mascotas del Mundial</h3>
+<img src="imagen2.png" alt="Mascotas">
+</section>
+
+<!-- CONTADOR -->
+<section>
+<h2>⏳ Cuenta regresiva</h2>
+
+<iframe src="http://es.watchisup.com/cuenta-atras/embed/mundial-2026-2026-06-11-18-00"></iframe>
+
+</section>
+
+<!-- MAPA -->
+<section>
+<h2>🗺️ Mapa turístico</h2>
+
+<iframe src="https://www.google.com/maps/d/embed?mid=1O5yPPe6aZ8b-kRja3sQ5a-ubTlc2R7Y&ehbc=2E312F"></iframe>
+
+</section>
+
+</div>
+
+<!-- BOTÓN TOP -->
+<button id="topBtn" onclick="window.scrollTo({top:0, behavior:'smooth'})">↑</button>
+
+<footer>
+<p>Creado por Ivette Escudero. 2026</p>
+</footer>
+
+</body>
+</html>
